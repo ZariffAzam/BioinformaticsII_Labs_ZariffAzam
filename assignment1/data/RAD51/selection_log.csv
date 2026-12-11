@@ -1,0 +1,36 @@
+gene,score,n_species,human_length,decision
+DMC1,0.999,2,340,only 2 species
+RAD51AP1,0.999,3,352,kept
+RPA1,0.999,6,616,kept
+BARD1,0.999,3,777,kept
+PALB2,0.999,2,1186,human sequence 1186 aa > 1000
+TP53,0.999,7,393,kept
+BLM,0.999,5,1417,human sequence 1417 aa > 1000
+RAD52,0.999,3,418,kept
+ATRX,0.999,3,2492,human sequence 2492 aa > 1000
+BRCA2,0.999,4,3418,human sequence 3418 aa > 1000
+BRCA1,0.999,4,1863,human sequence 1863 aa > 1000
+H2AX,0.999,4,143,kept
+XRCC3,0.999,3,346,kept
+RAD54B,0.998,3,910,kept
+ATM,0.997,2,3056,human sequence 3056 aa > 1000
+RAD51C,0.997,2,376,only 2 species
+EXO1,0.997,4,846,kept
+RAD50,0.997,4,1312,human sequence 1312 aa > 1000
+PCNA,0.997,8,261,kept
+CHEK1,0.997,5,476,kept
+RAD18,0.996,2,495,only 2 species
+FBH1,0.996,3,1043,human sequence 1043 aa > 1000
+BABAM2,0.995,7,383,kept
+FANCD2,0.994,5,1451,human sequence 1451 aa > 1000
+BRCC3,0.994,6,316,kept
+MND1,0.993,5,205,kept
+UBE2I,0.991,5,158,kept
+XRCC2,0.991,2,280,only 2 species
+TOP3A,0.989,2,1001,human sequence 1001 aa > 1000
+MRE11,0.989,5,708,kept
+MUS81,0.988,4,551,kept
+MDC1,0.988,3,2089,human sequence 2089 aa > 1000
+SUMO1,0.988,6,101,kept
+MAD2L2,0.987,7,211,kept
+FEN1,0.987,7,380,kept
